@@ -3,6 +3,7 @@
   "name": "specforge",
   "version": "0.1.0",
   "description": "Skills for authoring and checking temporal specifications in Lilo using the SpecForge CLI.",
+  "license": "Apache-2.0",
   "author": {
     "name": "Imiron",
     "email": "specforge@imiron.io"

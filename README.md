@@ -34,4 +34,8 @@ In your agent (e.g., Claude, Codex, GitHub Copilot), add this repository as a ma
 
 Once installed, skills can be invoked via commands like `/specforge:lilo-lang` through your agent's interface.
 
+## License
 
+Copyright 2026 Imiron.
+
+Licensed under the [Apache License, Version 2.0](LICENSE).
