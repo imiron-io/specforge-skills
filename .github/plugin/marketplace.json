@@ -12,7 +12,7 @@
       "name": "specforge",
       "source": "./",
       "description": "Skills for authoring and checking temporal specifications in Lilo using the SpecForge CLI.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
